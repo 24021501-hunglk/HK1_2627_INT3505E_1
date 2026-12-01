@@ -1,0 +1,6 @@
+Flask
+Flask-Talisman
+Flask-Limiter[redis]
+PyJWT
+python-dotenv
+cryptography
